@@ -10,6 +10,8 @@ tags:
   - cross-platform
   - robustness-eval
   - reimplementation
+Scope: Portfolio / research benchmark only; no commercial warranty or redistribution of third-party raw datasets.
+Source check: Dataset licenses and terms were not independently cleared for commercial packaging.
 ---
 
 # Indonesian Sarcasm Cross-Platform Re-Implementation
