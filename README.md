@@ -25,5 +25,14 @@ Re-implementation and cross-domain robustness benchmark inspired by **Maulana & 
 * Architectures: `indobert-base`, `indobert-large`, `xlm-roberta-base`, `xlm-roberta-large`.
 * Primary reporting: Sarcasm-class F1, Macro-F1, minority recall, confusion matrices, and ROC-AUC under zero-shot transfer.
 
+# Indonesian Sarcasm Cross-Platform Evaluation
+
+Reproducible evaluation of `indobenchmark/indobert-base-p1` for Indonesian sarcasm detection across Twitter and Reddit (`baseline` vs `balanced_groq` using `qwen/qwen3.8-27b` train-only augmentation).
+
+## Published Artifacts (Hugging Face Hub)
+- Baseline model: `artha-agastya/indobert-base-p1-sarcasm-id-baseline`
+- Balanced Groq model: `artha-agastya/indobert-base-p1-sarcasm-id-balanced-groq`
+- Reproducibility manifests & split: `artha-agastya/indobert-sarcasm-id-repro-artifacts`
+
 ## Commercial Inquiries
 For custom evaluation rubrics, red-teaming, or production NLP pipelines, see [SleepyNeuron](https://github.com/SleepyNeuron) (operated by PT. Artha Mandiri Sejahtera).
