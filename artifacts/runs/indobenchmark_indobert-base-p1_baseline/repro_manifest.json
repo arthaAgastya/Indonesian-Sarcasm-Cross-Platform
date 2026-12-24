@@ -1,0 +1,18 @@
+{
+  "model_name": "indobenchmark/indobert-base-p1",
+  "scenario": "baseline",
+  "train_jsonl": "/home/hpc/dosen01/Sarcasm Classification/artifacts/normalized/twitter_train.jsonl",
+  "train_sha256": "7dc13075477ea722604a30ca4d2e2a6eed81c716c2d02b6e02e6ccc3fed249b4",
+  "val_sha256": "eac78a081ff5158a10ad122b9e73f73c957f120d8f7e8490245a8f565d7259d5",
+  "test_sha256": {
+    "twitter": "5678252c160599cfb1ed2be025e2f88d203d45f5d9e62a74783002d7365574b2",
+    "reddit": "b7537f382438e3260625f7236d998dbf11f1426eeed19dde9f1f35a6b5d0c861"
+  },
+  "train_cfg": {
+    "lr": 2e-05,
+    "batch_size": 16,
+    "epochs": 12,
+    "seed": 42
+  },
+  "scenario_meta": "baseline"
+}

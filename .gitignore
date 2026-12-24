@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+data_raw/
+artifacts/balanced/
+artifacts/normalized/
+artifacts/runs/**/checkpoint-*/
+artifacts/runs/*balanced_dry_run*/
+artifacts/_hf_model_stage/
+artifacts/_hf_dataset_stage/
+*.safetensors
+*.bin
+*.pt

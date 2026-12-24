@@ -1,0 +1,33 @@
+{
+  "model": "indobenchmark/indobert-base-p1",
+  "scenario": "baseline",
+  "val": {
+    "eval_loss": 0.6701058745384216,
+    "eval_accuracy": 0.8805970149253731,
+    "eval_macro_f1": 0.8391839183918393,
+    "eval_sarcasm_f1": 0.7575757575757576,
+    "eval_sarcasm_precision": 0.7692307692307693,
+    "eval_sarcasm_recall": 0.746268656716418,
+    "eval_roc_auc": 0.8969703720204946
+  },
+  "tests": {
+    "twitter": {
+      "eval_loss": 0.712763249874115,
+      "eval_accuracy": 0.8661710037174721,
+      "eval_macro_f1": 0.8113604488078541,
+      "eval_sarcasm_f1": 0.7096774193548387,
+      "eval_sarcasm_precision": 0.7719298245614035,
+      "eval_sarcasm_recall": 0.6567164179104478,
+      "eval_roc_auc": 0.8894081572336338
+    },
+    "reddit": {
+      "eval_loss": 1.873423457145691,
+      "eval_accuracy": 0.6979461756373938,
+      "eval_macro_f1": 0.5428175361661173,
+      "eval_sarcasm_f1": 0.2765055131467345,
+      "eval_sarcasm_precision": 0.34460887949260044,
+      "eval_sarcasm_recall": 0.23087818696883852,
+      "eval_roc_auc": 0.569848820443681
+    }
+  }
+}
