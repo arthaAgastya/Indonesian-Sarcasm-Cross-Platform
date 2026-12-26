@@ -134,8 +134,6 @@ pip install -r requirements.txt
 # or: pip install torch transformers datasets scikit-learn pandas tqdm
 ```
 
-> No `requirements.txt` is tracked yet — install `torch`, `transformers`, `datasets`, `scikit-learn`, `pandas`, and `tqdm` manually if missing.
-
 ---
 
 ## Usage
