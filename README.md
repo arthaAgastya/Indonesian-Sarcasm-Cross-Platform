@@ -1,7 +1,7 @@
 ---
 language:
   - id
-license: cc-by-sa-4.0
+license: apache-2.0
 library_name: transformers
 pipeline_tag: text-classification
 tags:
@@ -201,5 +201,5 @@ For custom evaluation rubrics, red-teaming, or production NLP pipelines, see [Sl
 ---
 
 <p align="center">
-  Built with 🇮🇩 by <a href="https://github.com/arthaAgastya">I Made Artha Agastya</a> · CC-BY-SA-4.0
+  Built with 🇮🇩 by <a href="https://github.com/arthaAgastya">I Made Artha Agastya</a> · Apache-2.0
 </p>
